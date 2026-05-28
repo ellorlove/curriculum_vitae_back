@@ -16,11 +16,14 @@ const controller = {
             try{
                 await fs.access(infoPath, constants.R_OK)
                 const data = JSON.parse(await fs.readFile(infoPath))
+                
+                const fullUrl = `${req.protocol}://${req.get('host')}${req.originalUrl}`
                 items.push({
                     id,
                     name : data.name,
                     position : data.position,
-                    location : data.location
+                    location : data.location,
+                    url : `${fullUrl}/${id}`
                 })
             }
             catch(err){

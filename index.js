@@ -6,7 +6,9 @@ const app = express();
 app.use(cors())
 
 app.get('/', (req, res) => {
-    res.send({routes : []})
+    
+    const fullUrl = `${req.protocol}://${req.get('host')}${req.originalUrl}`
+    res.send({routes : [`${fullUrl}api`]})
 })
 
 app.use('/api', profileRouter)

@@ -20,7 +20,7 @@
             "NodeJS",
             "Express",
             "REST",
-            "Springboot"
+            "Spring Boot"
         ]
     },
     {
@@ -29,15 +29,13 @@
             "HTML + CSS",
             "SCSS",
             "SASS",
-            "Tailwind",
-            "Bootstrap"
+            "Tailwind"
         ]
     },
     {
         "name" : "Application Servers",
         "items" : [
-            "NodeJS",
-            "MAMP"
+            "NodeJS"
         ]
     },
     {
