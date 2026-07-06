@@ -6,9 +6,9 @@
         "achievements" : [
             "Supporting for existing projects",
             "Develpment for frontend projects (JavaScript, React, Redux)",
-            "Development for backend projects (Spring Boot)",
+            "Development for backend projects (Java, Spring Boot)",
             "Building a service for showing clients relationships using Observables (JavaScript, React, Redux)",
-            "Integrating frontend application (React) with existing backend application (Spring Boot)"
+            "Integrating frontend application (JavaScript, React) with existing backend application (Java, Spring Boot)"
         ]
     },
     {

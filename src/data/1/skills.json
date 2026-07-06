@@ -26,7 +26,8 @@
     {
         "name" : "Visual components",
         "items" : [
-            "HTML + CSS",
+            "HTML",
+            "CSS",
             "SCSS",
             "SASS",
             "Tailwind"
